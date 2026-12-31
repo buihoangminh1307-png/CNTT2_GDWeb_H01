@@ -5,7 +5,7 @@
 - **Lớp:**
 - **Link repository:**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**Claude
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**https://claude.ai/share/aada2fbf-359f-4ee1-9428-523fa446e051
 
 ## 4.7. Responsive mobile-first
 
